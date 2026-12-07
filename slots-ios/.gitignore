@@ -1,0 +1,6 @@
+# Generato da XcodeGen a partire da project.yml
+Slots.xcodeproj/
+xcuserdata/
+DerivedData/
+build/
+.DS_Store
