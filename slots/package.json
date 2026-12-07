@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:pages": "tsc -b && SLOTS_BASE=/catalogo-numismatico/ vite build --outDir ../docs --emptyOutDir"
   },
   "dependencies": {
     "lucide-react": "^1.24.0",

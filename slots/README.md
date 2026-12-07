@@ -17,10 +17,14 @@ npm run dev
 
 ## Installarla sull'iPhone (senza Xcode)
 
-1. Pubblicala online, ad esempio su [Vercel](https://vercel.com) (gratis):
-   *Add New › Project*, importa il repository da GitHub e in
-   **Root Directory** scegli `slots`. Vercel riconosce Vite da solo.
-2. Sull'iPhone apri l'indirizzo che ti dà Vercel con **Safari**.
-3. Tocca **Condividi › Aggiungi alla schermata Home**.
+La versione pubblicata sta nella cartella `docs/` del repository, servita da
+GitHub Pages su https://fsgarlata-arch.github.io/catalogo-numismatico/
 
-Si apre a schermo intero con la sua icona e funziona anche offline.
+1. Una volta sola, su GitHub: *Settings › Pages › Build and deployment*,
+   *Source* "Deploy from a branch", ramo `claude/vibrant-ramanujan-qbi5c6`,
+   cartella `/docs`, *Save*.
+2. Sull'iPhone apri l'indirizzo con **Safari** e tocca
+   **Condividi › Aggiungi alla schermata Home**.
+
+Dopo una modifica all'app, rigenera `docs/` con `npm run build:pages` e fai
+il commit: GitHub Pages si aggiorna da solo.

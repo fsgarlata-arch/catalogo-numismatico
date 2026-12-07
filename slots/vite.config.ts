@@ -4,6 +4,8 @@ import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
+  // Su GitHub Pages il sito sta in /catalogo-numismatico/ (vedi "build:pages").
+  base: process.env.SLOTS_BASE || '/',
   server: {
     port: Number(process.env.PORT) || 5174,
   },
@@ -23,7 +25,6 @@ export default defineConfig({
         background_color: '#F2F2F7',
         display: 'standalone',
         orientation: 'any',
-        start_url: '/',
         icons: [
           { src: 'pwa-192x192.png', sizes: '192x192', type: 'image/png' },
           { src: 'pwa-512x512.png', sizes: '512x512', type: 'image/png' },
