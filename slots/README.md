@@ -14,3 +14,13 @@ Le riunioni sono d'esempio (`src/dati/impegni.ts`): un'app web non può leggere 
 npm install
 npm run dev
 ```
+
+## Installarla sull'iPhone (senza Xcode)
+
+1. Pubblicala online, ad esempio su [Vercel](https://vercel.com) (gratis):
+   *Add New › Project*, importa il repository da GitHub e in
+   **Root Directory** scegli `slots`. Vercel riconosce Vite da solo.
+2. Sull'iPhone apri l'indirizzo che ti dà Vercel con **Safari**.
+3. Tocca **Condividi › Aggiungi alla schermata Home**.
+
+Si apre a schermo intero con la sua icona e funziona anche offline.
