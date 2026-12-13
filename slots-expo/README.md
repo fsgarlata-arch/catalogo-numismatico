@@ -55,7 +55,7 @@ serve più tenere acceso il Mac. Il piano gratuito basta.
    ```
 
    ```bash
-   npx eas-cli@latest update --branch main --environment preview --message "Prima versione"
+   npx eas-cli@latest update --branch main --environment preview --platform ios --message "Prima versione"
    ```
 
    `init` collega la cartella a un progetto "slots" nel tuo account;
@@ -64,7 +64,11 @@ serve più tenere acceso il Mac. Il piano gratuito basta.
 3. Apri Slots da Expo Go (scheda dei progetti) o dalla pagina
    dell'aggiornamento su expo.dev.
 
-Dopo una modifica all'app basta rilanciare l'ultimo comando.
+Dopo una modifica all'app basta rilanciare l'ultimo comando (`--platform ios`
+serve perché la versione web richiederebbe pacchetti in più).
+
+Il progetto è già collegato all'account `fsgarlata2` (vedi `app.json`):
+https://expo.dev/accounts/fsgarlata2/projects/slots
 
 ## Note
 
